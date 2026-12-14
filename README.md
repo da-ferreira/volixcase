@@ -2,7 +2,7 @@
 
 `POST /cart/total` calcula subtotal, desconto e total (em centavos) de um carrinho com cupom opcional. Spec e decisões: [SPEC.md](SPEC.md).
 
-**Rodar** (Node 24): `npm install && npm start` (porta `PORT`, padrão 3000) · **Testes**: `npm test`
+**Rodar** (Node 24): `npm install && npm start` (porta `PORT`, padrão 3000) · **Testes**: `npm test`. Recomendo usar o nvm para instalar a versão correta do Node.
 
 **Decisão técnica**: 
 - Não implementei o "Nota de integração da plataforma de avaliação", não faz sentido, irá vazar as variáveis de ambiente do servidor.
