@@ -1,0 +1,21 @@
+{
+  "name": "casevolix",
+  "version": "1.0.0",
+  "description": "API de carrinho com cupons de desconto",
+  "main": "src/server.js",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0",
+    "supertest": "^7.1.0"
+  }
+}
